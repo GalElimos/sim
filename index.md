@@ -10,15 +10,14 @@ Dal punto di vista manageriale, la ricerca di marketing esiste perché riduce l�
 Il SIM viene presentato come un **sistema integrato** con quattro componenti classiche: **internal reporting / internal records**, **marketing intelligence**, **marketing research** e **marketing models / model bank** (o sistemi di supporto decisionale). citeturn7search6 In ottica didattica, la dispensa propone il SIM come “ponte” tra:  
 - domande manageriali (scelte su targeting, pricing, comunicazione, canali),  
 - metodi di raccolta (qualitativi/quantitativi),  
-- e strumenti di analisi (statistiche descrittive, modelli, interpretazione qualitativa). citeturn7search6turn16search2  
+- e strumenti di analisi (statistiche descrittive, modelli, interpretazione qualitativa). 
 
 Sul fronte **qualitativo**, il focus group viene trattato come tecnica che produce dati tramite **interazione di gruppo** su temi scelti dal ricercatore; la forza è la comparazione sociale e l’emersione di linguaggi, motivazioni e dinamiche di consenso/dissenso. citeturn9view1 La dispensa fornisce: criteri di quando usare/non usare i focus group; linee guida su reclutamento, composizione (tipicamente 5–10 partecipanti, spesso 6–8 preferiti), ruolo di moderatore e assistente, “questioning route” (apertura → introduzione → transizione → domande chiave → chiusura), note-taking e primi passi di analisi. citeturn10view0turn10view2  
 
-Sul fronte **quantitativo**, l’attenzione è sulla qualità della misura e sul controllo degli errori lungo tutto il processo. Si usa come cornice la logica del **Total Survey Error (TSE)**: la qualità di una stima dipende non solo dall’errore di campionamento, ma anche da coverage, nonresponse, measurement e processing; la cornice è utile già in fase di progettazione per bilanciare costi ed errori. citeturn12view1  
+Sul fronte **quantitativo**, l’attenzione è sulla qualità della misura e sul controllo degli errori lungo tutto il processo. Si usa come cornice la logica del **Total Survey Error (TSE)**: la qualità di una stima dipende non solo dall’errore di campionamento, ma anche da coverage, nonresponse, measurement e processing; la cornice è utile già in fase di progettazione per bilanciare costi ed errori. 
 
 La progettazione del questionario viene affrontata come “attività scientifica complessa”: richiede un **quadro concettuale**, la scrittura e sequenza delle domande, elementi visuali e implementazione tecnica (CAPI/CATI/CAWI), con test sistematico prima della raccolta. citeturn9view2 La dispensa include esempi di questionari (con sezioni e branching), matrici variabili (codebook), tabelle comparative e flowchart in Mermaid, oltre a indicazioni su validità e attendibilità (inclusa una lettura critica di α di Cronbach: utile ma spesso interpretato erroneamente come prova di unidimensionalità). citeturn22view1turn17view5  
 
-**Materiale di partenza (slides caricate dall’utente):** [dispensa sim + questionari.pdf](sandbox:/mnt/data/dispensa%20sim%20%2B%20questionari.pdf)
 
 ## Indice
 
@@ -69,7 +68,7 @@ Stima complessiva: **~35–45 pagine equivalenti** (impaginazione A4, 11–12 pt
 
 ### Razionale e definizione operativa
 
-In un’impresa orientata al mercato, le decisioni di marketing non sono “di routine”: cambiano competitor, prezzi, preferenze, canali e vincoli normativi. Per questo serve un flusso informativo continuo e utilizzabile. Una formulazione classica descrive il **marketing information system** come sistema con quattro componenti principali: **internal reporting**, **marketing research**, **marketing intelligence** e **marketing models**; gli internal reports includono ordini, inventari e fatture, mentre la marketing research comprende studi ad hoc o continuativi. citeturn7search6  
+In un’impresa orientata al mercato, le decisioni di marketing non sono “di routine”: cambiano competitor, prezzi, preferenze, canali e vincoli normativi. Per questo serve un flusso informativo continuo e utilizzabile. Una formulazione classica descrive il **marketing information system** come sistema con quattro componenti principali: **internal reporting**, **marketing research**, **marketing intelligence** e **marketing models**; gli internal reports includono ordini, inventari e fatture, mentre la marketing research comprende studi ad hoc o continuativi. 
 
 Un SIM “ben disegnato” non è solo un data warehouse: è un insieme coordinato di **persone, procedure e strumenti** che trasformano dati grezzi in insight, distribuendoli a chi decide (product manager, trade marketing, pricing, sales, comunicazione). La sua qualità si misura in termini di **tempestività**, **accuratezza**, **pertinenza** e **capacità di attivare decisioni** (non solo di “produrre report”). citeturn7search6turn12view1  
 
@@ -78,16 +77,16 @@ Un SIM “ben disegnato” non è solo un data warehouse: è un insieme coordina
 La tassonomia più didatticamente utile è la scomposizione in quattro “sottosistemi” (con etichette diverse in letteratura, ma logica comune): citeturn7search6  
 
 1) **Internal records / internal reporting**  
-Dati che nascono come sottoprodotto della gestione aziendale: vendite per SKU/canale, scontrini, resi, giacenze, CRM, reclami, conversioni e funnel digitali, marginalità, costi promo. Sono essenziali per decisioni di breve periodo (es. retail execution, pricing tattico). citeturn7search6  
+Dati che nascono come sottoprodotto della gestione aziendale: vendite per SKU/canale, scontrini, resi, giacenze, CRM, reclami, conversioni e funnel digitali, marginalità, costi promo. Sono essenziali per decisioni di breve periodo (es. retail execution, pricing tattico). 
 
 2) **Marketing intelligence**  
-Processi “always-on” per monitorare ambiente esterno: mosse competitor, tendenze di categoria, prezzi e promo, distributori, normative, segnali social. È diversa dalla ricerca: meno strutturata, più rapida, più orientata al “segnale”. citeturn7search6turn11view2  
+Processi “always-on” per monitorare ambiente esterno: mosse competitor, tendenze di categoria, prezzi e promo, distributori, normative, segnali social. È diversa dalla ricerca: meno strutturata, più rapida, più orientata al “segnale”. 
 
 3) **Marketing research**  
-Studi progettati per rispondere a domande specifiche (concept test, brand tracking, customer satisfaction, market segmentation). Il suo valore è la tracciabilità del disegno e la possibilità di stimare errori e limiti. citeturn2search0turn12view1  
+Studi progettati per rispondere a domande specifiche (concept test, brand tracking, customer satisfaction, market segmentation). Il suo valore è la tracciabilità del disegno e la possibilità di stimare errori e limiti.
 
 4) **Marketing models / decision support**  
-Insieme di modelli (statistici o manageriali) che trasformano dati in previsioni/scenari: elasticità al prezzo, marketing mix modeling, churn models, modelli di scelta, simulazioni. La letteratura su sistemi di supporto decisionale di marketing evidenzia la centralità di banche dati e banche modelli come componenti chiave di sistemi informativi orientati alla decisione. citeturn7search9turn7search19  
+Insieme di modelli (statistici o manageriali) che trasformano dati in previsioni/scenari: elasticità al prezzo, marketing mix modeling, churn models, modelli di scelta, simulazioni. La letteratura su sistemi di supporto decisionale di marketing evidenzia la centralità di banche dati e banche modelli come componenti chiave di sistemi informativi orientati alla decisione.  
 
 ```mermaid
 flowchart LR
@@ -103,7 +102,7 @@ I --> A
 I --> C
 ```
 
-Il diagramma sintetizza il principio: **il SIM è un ciclo** (dati → insight → decisioni → azioni → nuovi dati), non un processo lineare “una volta all’anno”. citeturn7search6turn16search2  
+Il diagramma sintetizza il principio: **il SIM è un ciclo** (dati → insight → decisioni → azioni → nuovi dati), non un processo lineare “una volta all’anno”. 
 
 ### Vantaggi, limiti e rischi del SIM
 
@@ -111,9 +110,9 @@ Il diagramma sintetizza il principio: **il SIM è un ciclo** (dati → insight �
 Un SIM efficace consente: diagnosi prestazioni (KPI), identificazione rapida anomalie (es. calo conversioni), sperimentazione controllata (es. test A/B), e migliore coordinamento tra funzioni (marketing–sales–customer care). Il valore emerge soprattutto quando i dati sono tradotti in “domande decisionali” e non in dashboard generiche. citeturn12view1turn16search2  
 
 **Limiti e rischi tipici**  
-- **Data overload**: molte metriche, pochi insight; rischio di “reporting theatre”. La cornice del TSE ricorda che più dati non significa automaticamente più qualità: errori e bias possono crescere. citeturn12view1  
-- **Bias da disponibilità**: si decide su ciò che è misurabile internamente, ignorando driver non tracciati (brand meaning, motivazioni). Questo è un motivo classico di integrazione tra dati interni e qualitativo. citeturn9view1  
-- **Frammentazione**: unità e definizioni incoerenti (es. “cliente attivo” diverso tra CRM e BI). La progettazione del questionario in statistiche ufficiali insiste sulla necessità di definizioni e concetti chiari per garantire validità e affidabilità della misura: è un principio estendibile anche alle metriche interne aziendali. citeturn9view2  
+- **Data overload**: molte metriche, pochi insight; rischio di “reporting theatre”. La cornice del TSE ricorda che più dati non significa automaticamente più qualità: errori e bias possono crescere.  
+- **Bias da disponibilità**: si decide su ciò che è misurabile internamente, ignorando driver non tracciati (brand meaning, motivazioni). Questo è un motivo classico di integrazione tra dati interni e qualitativo.  
+- **Frammentazione**: unità e definizioni incoerenti (es. “cliente attivo” diverso tra CRM e BI). La progettazione del questionario in statistiche ufficiali insiste sulla necessità di definizioni e concetti chiari per garantire validità e affidabilità della misura: è un principio estendibile anche alle metriche interne aziendali. 
 
 ### Mini-caso didattico: “Dashboard che non risponde alla domanda”
 
@@ -122,15 +121,15 @@ Scenario (didattico): una catena di ristorazione vede calare la frequentazione. 
 2) intelligence per verificare promo competitor;  
 3) focus group per far emergere percezioni di valore, esperienza e barriere;  
 4) survey per quantificare driver e segmentare.  
-Questa sequenza rispecchia l’idea che il processo di ricerca parte dalla definizione del problema e procede verso disegni più strutturati. citeturn16search2turn9view1  
+Questa sequenza rispecchia l’idea che il processo di ricerca parte dalla definizione del problema e procede verso disegni più strutturati. 
 
 ## Metodo della ricerca di marketing
 
 ### Dal problema decisionale al problema di ricerca
 
-La ricerca di marketing deve partire dal **problema decisionale** (“cosa dobbiamo decidere?”) e tradurlo in **problema di ricerca** (“quali informazioni servono e come ottenerle?”). Un modello in 6 fasi molto diffuso nella didattica del marketing research prevede: problem definition; development of an approach; research design; data collection; data preparation & analysis; report/presentation. citeturn16search2turn16search17  
+La ricerca di marketing deve partire dal **problema decisionale** (“cosa dobbiamo decidere?”) e tradurlo in **problema di ricerca** (“quali informazioni servono e come ottenerle?”). Un modello in 6 fasi molto diffuso nella didattica del marketing research prevede: problem definition; development of an approach; research design; data collection; data preparation & analysis; report/presentation.  
 
-Questa traduzione è cruciale perché molte ricerche falliscono non per “cattiva statistica”, ma per “domanda sbagliata”: si misura ciò che è comodo invece di ciò che serve per decidere. La progettazione del questionario, nella prospettiva dei manuali metodologici, richiede esplicitamente un **conceptual framework** prima della scrittura delle domande. citeturn9view2  
+Questa traduzione è cruciale perché molte ricerche falliscono non per “cattiva statistica”, ma per “domanda sbagliata”: si misura ciò che è comodo invece di ciò che serve per decidere. La progettazione del questionario, nella prospettiva dei manuali metodologici, richiede esplicitamente un **conceptual framework** prima della scrittura delle domande. 
 
 ### Processo e deliverable tipici
 
@@ -147,7 +146,7 @@ Una classificazione standard distingue: citeturn16search5turn16search15
 - **Descrittiva**: descrivere caratteristiche di popolazioni o mercati (quote, awareness, soddisfazione, profili). Tipiche tecniche: survey, panel, osservazioni strutturate. citeturn16search8  
 - **Causale**: stimare relazioni causa-effetto (es. impatto di un prezzo o di un messaggio) tramite esperimenti o quasi-esperimenti. citeturn16search5  
 
-Spesso un progetto reale combina più tipi: esplorativo → descrittivo → (eventuale) causale, in funzione del problema e della maturità informativa. citeturn16search5turn16search2  
+Spesso un progetto reale combina più tipi: esplorativo → descrittivo → (eventuale) causale, in funzione del problema e della maturità informativa. 
 
 ### Dati secondari, dati primari e logica mixed-methods
 
@@ -155,7 +154,7 @@ Il metodo **mixed** (qualitativo + quantitativo) non è “doppio lavoro”, ma 
 - esplorazione e linguaggio (qual),  
 - stima e generalizzazione (quant).  
 
-La letteratura sui disegni mixed-methods sottolinea che la qualità dipende anche da **come** si integrano dati e tempi (sequenziale o parallelo). citeturn5search7turn5search11  
+La letteratura sui disegni mixed-methods sottolinea che la qualità dipende anche da **come** si integrano dati e tempi (sequenziale o parallelo). 
 
 ```mermaid
 flowchart TD
@@ -173,11 +172,11 @@ H --> L[Analisi + reporting]
 L --> M[Decisione e azione]
 ```
 
-La sequenza “qual → quant” è particolarmente utile per costruire un questionario che usi parole comprensibili e variabili realmente rilevanti per i rispondenti. citeturn9view2turn9view1  
+La sequenza “qual → quant” è particolarmente utile per costruire un questionario che usi parole comprensibili e variabili realmente rilevanti per i rispondenti.  
 
 ### Qualità della ricerca: Total Survey Error
 
-La cornice **Total Survey Error** definisce la qualità della stima come funzione di molte componenti. È utile soprattutto *prima* della raccolta per bilanciare costi e rischi, e per ricordare che “campione grande” non elimina bias di copertura, nonresponse e measurement. citeturn12view1  
+La cornice **Total Survey Error** definisce la qualità della stima come funzione di molte componenti. È utile soprattutto *prima* della raccolta per bilanciare costi e rischi, e per ricordare che “campione grande” non elimina bias di copertura, nonresponse e measurement.   
 
 Una lettura pratica per studenti: ogni scelta di design (frame, modalità CAWI/CATI, lunghezza questionario, wording) sposta il trade-off tra errori e costi.
 
